@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Политика конфиденциальности — Doctor Ali Pro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Serif+4:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #f7f5f0;
+      --surface: #ffffff;
+      --ink: #1a1a18;
+      --muted: #6b6b60;
+      --accent: #2d6a4f;
+      --accent-light: #e8f5ee;
+      --border: #e0ddd5;
+      --rule: #c8c4b8;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--ink);
+      font-family: 'Source Serif 4', Georgia, serif;
+      font-weight: 300;
+      line-height: 1.8;
+      min-height: 100vh;
+    }
+
+    /* Header */
+    header {
+      background: var(--accent);
+      color: #fff;
+      padding: 56px 24px 48px;
+      text-align: center;
+    }
+
+    .badge {
+      display: inline-block;
+      font-family: 'Source Serif 4', serif;
+      font-size: 11px;
+      font-weight: 400;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.7);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 2px;
+      padding: 5px 14px;
+      margin-bottom: 20px;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(28px, 5vw, 44px);
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    header .subtitle {
+      font-size: 14px;
+      color: rgba(255,255,255,0.65);
+      letter-spacing: 0.05em;
+    }
+
+    /* Main */
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    /* Meta bar */
+    .meta {
+      display: flex;
+      gap: 32px;
+      flex-wrap: wrap;
+      justify-content: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: none;
+      padding: 18px 32px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .meta span strong {
+      color: var(--ink);
+      font-weight: 400;
+    }
+
+    /* Sections */
+    .section {
+      margin-top: 48px;
+      animation: fadeUp 0.5s ease both;
+    }
+
+    .section:nth-child(2) { animation-delay: 0.05s; }
+    .section:nth-child(3) { animation-delay: 0.10s; }
+    .section:nth-child(4) { animation-delay: 0.15s; }
+    .section:nth-child(5) { animation-delay: 0.20s; }
+    .section:nth-child(6) { animation-delay: 0.25s; }
+    .section:nth-child(7) { animation-delay: 0.30s; }
+    .section:nth-child(8) { animation-delay: 0.35s; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .section-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 600;
+      min-width: 24px;
+    }
+
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .section-rule {
+      flex: 1;
+      height: 1px;
+      background: var(--rule);
+    }
+
+    .section p {
+      color: var(--ink);
+      font-size: 15.5px;
+      margin-bottom: 12px;
+    }
+
+    /* List */
+    .item-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 4px;
+    }
+
+    .item-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 15.5px;
+      color: var(--ink);
+      background: var(--accent-light);
+      border-left: 3px solid var(--accent);
+      padding: 10px 16px;
+      border-radius: 0 6px 6px 0;
+    }
+
+    .item-list li::before {
+      content: '—';
+      color: var(--accent);
+      font-weight: 600;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* Contact card */
+    .contact-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 28px 32px;
+      display: grid;
+      gap: 12px;
+    }
+
+    .contact-row {
+      display: flex;
+      gap: 16px;
+      align-items: center;
+      font-size: 15px;
+    }
+
+    .contact-label {
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      min-width: 80px;
+    }
+
+    .contact-value {
+      color: var(--ink);
+    }
+
+    .contact-value a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .contact-value a:hover { text-decoration: underline; }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 12px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 480px) {
+      .meta { flex-direction: column; gap: 8px; align-items: center; }
+      .contact-row { flex-direction: column; gap: 4px; }
+      .contact-label { min-width: auto; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="badge">Mehrigiyo MCHJ</div>
+  <h1>Политика конфиденциальности</h1>
+  <p class="subtitle">Doctor Ali Pro</p>
+</header>
+
+<div class="meta">
+  <span><strong>Дата вступления в силу:</strong> 5 апреля 2026 г.</span>
+  <span><strong>Разработчик:</strong> Mehrigiyo MCHJ</span>
+  <span><strong>Приложение:</strong> Doctor Ali Pro</span>
+</div>
+
+<main>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">01</span>
+      <h2 class="section-title">Общие положения</h2>
+      <div class="section-rule"></div>
+    </div>
+    <p>Настоящая Политика конфиденциальности описывает, как приложение <strong>Doctor Ali Pro</strong>, разработанное компанией Mehrigiyo MCHJ, собирает, использует и защищает персональные данные пользователей.</p>
+    <p>Используя Приложение, вы соглашаетесь с условиями настоящей Политики.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">02</span>
+      <h2 class="section-title">Собираемые данные</h2>
+      <div class="section-rule"></div>
+    </div>
+    <p>Приложение Doctor Ali Pro собирает следующие данные:</p>
+    <ul class="item-list">
+      <li>Имя и фамилия врача</li>
+      <li>Номер телефона</li>
+      <li>Специализация и стаж работы</li>
+      <li>Данные о консультациях с пациентами</li>
+      <li>Технические данные устройства (модель, версия ОС)</li>
+      <li>Push-уведомления (токен устройства)</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Цели использования данных</h2>
+      <div class="section-rule"></div>
+    </div>
+    <p>Собранные данные используются исключительно для:</p>
+    <ul class="item-list">
+      <li>Идентификации врача в системе</li>
+      <li>Организации консультаций между врачом и пациентом</li>
+      <li>Отправки уведомлений о новых консультациях</li>
+      <li>Улучшения работы Приложения</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Хранение и защита данных</h2>
+      <div class="section-rule"></div>
+    </div>
+    <p>Все данные хранятся на защищённых серверах Mehrigiyo MCHJ. Передача данных осуществляется по зашифрованному протоколу <strong>HTTPS</strong>.</p>
+    <p>Мы не передаём персональные данные третьим лицам без согласия пользователя, за исключением случаев, предусмотренных законодательством Республики Узбекистан.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">05</span>
+      <h2 class="section-title">Права пользователя</h2>
+      <div class="section-rule"></div>
+    </div>
+    <p>Вы имеете право:</p>
+    <ul class="item-list">
+      <li>Запросить доступ к своим персональным данным</li>
+      <li>Потребовать исправления неточных данных</li>
+      <li>Запросить удаление своих данных</li>
+      <li>Отозвать согласие на обработку данных</li>
+    </ul>
+    <p style="margin-top: 16px;">Для реализации своих прав обратитесь к нам по контактным данным, указанным ниже.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">06</span>
+      <h2 class="section-title">Push-уведомления</h2>
+      <div class="section-rule"></div>
+    </div>
+    <p>Приложение использует push-уведомления для информирования врача о новых запросах на консультацию. Вы можете отключить уведомления в настройках вашего устройства.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">07</span>
+      <h2 class="section-title">Изменения в Политике</h2>
+      <div class="section-rule"></div>
+    </div>
+    <p>Мы оставляем за собой право изменять настоящую Политику конфиденциальности. Об изменениях пользователи будут уведомлены через Приложение.</p>
+    <p>Продолжение использования Приложения после внесения изменений означает согласие с новой редакцией Политики.</p>
+  </div>
+
+  <div class="section">
+    <div class="section-header">
+      <span class="section-num">08</span>
+      <h2 class="section-title">Контактная информация</h2>
+      <div class="section-rule"></div>
+    </div>
+    <div class="contact-card">
+      <div class="contact-row">
+        <span class="contact-label">Компания</span>
+        <span class="contact-value">Mehrigiyo MCHJ</span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-label">Email</span>
+        <span class="contact-value"><a href="mailto:info@mehrigiyo.uz">info@mehrigiyo.uz</a></span>
+      </div>
+      <div class="contact-row">
+        <span class="contact-label">Адрес</span>
+        <span class="contact-value">Республика Узбекистан, г. Ташкент</span>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  &copy; 2026 Mehrigiyo MCHJ. Все права защищены. — Doctor Ali Pro
+</footer>
+
+</body>
+</html>
